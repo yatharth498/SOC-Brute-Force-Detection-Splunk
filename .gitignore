@@ -1,0 +1,22 @@
+﻿# Original and extracted investigation datasets
+Dataset/Original/
+Dataset/Extracted/
+
+# Large evidence and data files
+*.zip
+*.evtx
+*.pcap
+*.pcapng
+*.E01
+*.dd
+*.raw
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Windows and editor files
+Thumbs.db
+Desktop.ini
+.vscode/
